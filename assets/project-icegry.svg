@@ -1,1 +1,101 @@
 
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" fill="none">
+  <defs>
+    <linearGradient id="background" x1="0" y1="0" x2="1000" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#EAE5DB"/>
+      <stop offset="1" stop-color="#D5CCBD"/>
+    </linearGradient>
+    <linearGradient id="fabric" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#56534D"/>
+      <stop offset="1" stop-color="#252522"/>
+    </linearGradient>
+    <linearGradient id="shirt" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F8F5ED"/>
+      <stop offset="1" stop-color="#CFC8BB"/>
+    </linearGradient>
+    <linearGradient id="coat" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#A89A83"/>
+      <stop offset="1" stop-color="#70634F"/>
+    </linearGradient>
+    <pattern id="grain" width="7" height="7" patternUnits="userSpaceOnUse">
+      <circle cx="1" cy="1" r=".5" fill="#5B5143" opacity=".15"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="440" rx="16" fill="url(#background)"/>
+  <rect width="1000" height="440" rx="16" fill="url(#grain)"/>
+  <rect x="1" y="1" width="998" height="438" rx="15" stroke="#A99B85" stroke-opacity=".6"/>
+
+  <!-- Editorial layout -->
+  <path d="M45 42H955V398H45V42Z" stroke="#8D806D" stroke-opacity=".45"/>
+  <path d="M495 65V375" stroke="#9B8E7A" stroke-opacity=".45"/>
+
+  <!-- Brand information -->
+  <text x="82" y="91" fill="#756A59" font-family="monospace" font-size="11" letter-spacing="3">NIKHILESH.OS / PROJECT 03</text>
+
+  <text x="79" y="191" fill="#24231F" font-family="Georgia,serif" font-size="76" letter-spacing="3">ICEGRY</text>
+
+  <path d="M85 211H424" stroke="#8D806D"/>
+
+  <text x="85" y="251" fill="#39362F" font-family="Georgia,serif" font-size="23">THE ART OF EVERYDAY STYLE.</text>
+
+  <text x="85" y="286" fill="#776C5B" font-family="monospace" font-size="11" letter-spacing="2">CONTEMPORARY FASHION</text>
+
+  <text x="85" y="341" fill="#50493F" font-family="monospace" font-size="11">DIGITAL FASHION EXPERIENCE</text>
+  <text x="85" y="362" fill="#756A59" font-family="monospace" font-size="10">STYLE / COLLECTION / PRESENTATION</text>
+
+  <!-- Fashion editorial panel -->
+  <rect x="522" y="65" width="402" height="310" rx="2" fill="#BEB29F"/>
+
+  <!-- Studio background -->
+  <rect x="536" y="79" width="374" height="282" fill="#D7CCBA"/>
+  <path d="M536 299H910" stroke="#A99B85" stroke-opacity=".55"/>
+  <path d="M536 305L910 305" stroke="#A99B85" stroke-opacity=".25"/>
+
+  <!-- Soft studio shadows -->
+  <ellipse cx="738" cy="333" rx="135" ry="13" fill="#544A3C" opacity=".16"/>
+
+  <!-- Clothes rail -->
+  <path d="M614 112H851" stroke="#403C35" stroke-width="3"/>
+  <path d="M631 112V327M835 112V327" stroke="#403C35" stroke-width="2"/>
+  <path d="M618 327H848" stroke="#403C35" stroke-width="3"/>
+  <circle cx="631" cy="111" r="4" fill="#403C35"/>
+  <circle cx="835" cy="111" r="4" fill="#403C35"/>
+
+  <!-- Left garment: cream shirt -->
+  <path d="M667 132L646 144L627 180L646 190L657 171L653 287H727L723 171L735 190L753 180L734 144L714 132L691 148L667 132Z" fill="url(#shirt)" stroke="#938675" stroke-width="1.2"/>
+  <path d="M667 132L691 148L679 185L656 145L667 132Z" fill="#E5DFD3" stroke="#A69A87"/>
+  <path d="M714 132L691 148L704 185L725 145L714 132Z" fill="#E5DFD3" stroke="#A69A87"/>
+  <path d="M679 185L691 148L704 185L691 199L679 185Z" fill="#D8D0C1" stroke="#A69A87"/>
+  <path d="M691 199V287" stroke="#B1A795" stroke-width="1"/>
+  <path d="M659 222H681M701 222H721" stroke="#C3BAAA" stroke-width="1"/>
+  <circle cx="696" cy="218" r="1.7" fill="#827764"/>
+  <circle cx="696" cy="232" r="1.7" fill="#827764"/>
+  <circle cx="696" cy="246" r="1.7" fill="#827764"/>
+
+  <!-- Center garment: dark jacket -->
+  <path d="M763 135L743 147L728 180L745 190L754 174L751 288H829L826 174L837 190L853 180L834 147L814 135L788 151L763 135Z" fill="url(#fabric)" stroke="#3A3833" stroke-width="1.5"/>
+  <path d="M763 135L788 151L776 195L751 149L763 135Z" fill="#4B4841" stroke="#9A8C77"/>
+  <path d="M814 135L788 151L801 195L827 149L814 135Z" fill="#34332F" stroke="#9A8C77"/>
+  <path d="M776 195L788 151L801 195L788 213L776 195Z" fill="#242421" stroke="#9A8C77"/>
+  <path d="M788 213V288" stroke="#8D806D" stroke-opacity=".8"/>
+  <path d="M759 233H777L774 255H758Z" stroke="#A99B85" stroke-opacity=".7"/>
+  <path d="M800 233H818L820 255H803Z" stroke="#A99B85" stroke-opacity=".7"/>
+  <circle cx="794" cy="226" r="2" fill="#B9A98F"/>
+  <circle cx="794" cy="242" r="2" fill="#B9A98F"/>
+
+  <!-- Garment hangers -->
+  <path d="M680 132C680 118 700 118 700 132" stroke="#655D50" stroke-width="1.6"/>
+  <path d="M776 135C776 120 798 120 798 135" stroke="#B6A88F" stroke-width="1.6"/>
+
+  <!-- Small editorial label -->
+  <rect x="553" y="91" width="98" height="23" fill="#EAE3D6"/>
+  <text x="602" y="106" text-anchor="middle" fill="#494337" font-family="monospace" font-size="9" letter-spacing="1">COLLECTION 01</text>
+
+  <text x="553" y="347" fill="#5E5548" font-family="Georgia,serif" font-size="13" letter-spacing="1">Less, but better.</text>
+
+  <!-- Footer -->
+  <text x="82" y="414" fill="#756A59" font-family="monospace" font-size="10" letter-spacing="2">FASHION · FORM · DIGITAL EXPERIENCE</text>
+  <text x="915" y="414" text-anchor="end" fill="#756A59" font-family="monospace" font-size="10">03 / 03</text>
+</svg>
+
