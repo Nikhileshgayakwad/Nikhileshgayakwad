@@ -9,6 +9,14 @@
 
 <br/>
 
+
+<div align="center">
+  <img src="assets/nikhilesh-os.svg" width="100%" alt="Nikhilesh OS Developer Terminal"/>
+</div>
+
+<br/>
+
+
 <div align="center">
   <a href="https://linkedin.com/in/nikhilesh-gayakwad-39523b31b/">
     <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
