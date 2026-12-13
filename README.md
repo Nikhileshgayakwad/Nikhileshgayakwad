@@ -46,6 +46,64 @@
 </div>
 
 
+---
+
+## 🚀 Featured Projects
+
+<div align="center">
+
+<table>
+<tr>
+<td width="50%" align="center">
+
+### ARPAN
+**Bespoke Tailoring Platform**
+
+Premium digital tailoring experience with product catalog and content management.
+
+`JavaScript` `Supabase` `CSS`
+
+<a href="https://arpan-bespoke-tailoring-backend.vercel.app/">
+<img src="https://img.shields.io/badge/Explore_Live_Project-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+
+</td>
+<td width="50%" align="center">
+
+### JEVAN
+**Restaurant Experience**
+
+Modern vegetarian restaurant platform with dynamic menu management.
+
+`JavaScript` `Node.js` `MongoDB`
+
+<a href="https://resturent-gamma-one.vercel.app/">
+<img src="https://img.shields.io/badge/Explore_Live_Project-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
+</a>
+
+</td>
+</tr>
+<tr>
+<td colspan="2" align="center">
+
+### ICEGRY
+**Interactive Web Experience**
+
+Modern interactive website with responsive UI and engaging visual experience.
+
+`React` `JavaScript` `CSS`
+
+<a href="https://icegry-six.vercel.app/#/">
+<img src="https://img.shields.io/badge/Explore_Live_Project-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
+</a>
+
+</td>
+</tr>
+</table>
+
+</div>
+
+
 
 <div align="center">
   <img
