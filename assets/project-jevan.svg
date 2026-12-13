@@ -1,0 +1,83 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#101C19"/>
+      <stop offset="1" stop-color="#172B25"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F5DCA5"/>
+      <stop offset=".5" stop-color="#D1A85C"/>
+      <stop offset="1" stop-color="#9A7540"/>
+    </linearGradient>
+    <linearGradient id="plate" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F6EAD4"/>
+      <stop offset="1" stop-color="#BFAE8D"/>
+    </linearGradient>
+    <radialGradient id="food" cx="0" cy="0" r="1" gradientUnits="userSpaceOnUse" gradientTransform="translate(750 202) rotate(90) scale(105)">
+      <stop stop-color="#D5A24B"/>
+      <stop offset=".65" stop-color="#9B6230"/>
+      <stop offset="1" stop-color="#4A3324"/>
+    </radialGradient>
+    <pattern id="texture" width="12" height="12" patternUnits="userSpaceOnUse">
+      <path d="M0 12L12 0" stroke="#E5D4AC" stroke-opacity=".045"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="440" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="440" rx="18" fill="url(#texture)"/>
+  <rect x="1" y="1" width="998" height="438" rx="17" stroke="#CBA96A" stroke-opacity=".35"/>
+
+  <!-- Editorial frame -->
+  <path d="M42 42H958V398H42V42Z" stroke="#CBA96A" stroke-opacity=".32"/>
+  <path d="M58 58H942V382H58V58Z" stroke="#CBA96A" stroke-opacity=".12"/>
+
+  <!-- Left typography -->
+  <text x="86" y="99" fill="#CBA96A" font-family="monospace" font-size="12" letter-spacing="4">NIKHILESH.OS / PROJECT 02</text>
+
+  <text x="82" y="192" fill="url(#gold)" font-family="Georgia,serif" font-size="76" letter-spacing="7">JEVAN</text>
+  <path d="M88 213H455" stroke="url(#gold)" stroke-width="1"/>
+
+  <text x="88" y="252" fill="#F4EBDD" font-family="Georgia,serif" font-size="23" letter-spacing="2">THE DINING EXPERIENCE</text>
+  <text x="88" y="291" fill="#B7C8B7" font-family="monospace" font-size="13">ATITHI DEVO BHAVA.</text>
+
+  <text x="88" y="345" fill="#CBA96A" font-family="monospace" font-size="11" letter-spacing="2">PURE VEGETARIAN RESTAURANT</text>
+  <text x="88" y="367" fill="#B7C8B7" font-family="monospace" font-size="11">DIGITAL MENU / ADMIN MANAGEMENT</text>
+
+  <!-- Right decorative dining composition -->
+  <g transform="translate(575 65)">
+    <!-- Backdrop arch -->
+    <path d="M95 264V126C95 55 151 12 220 12C289 12 345 55 345 126V264" stroke="#CBA96A" stroke-opacity=".5" stroke-width="2"/>
+    <path d="M115 264V132C115 72 159 34 220 34C281 34 325 72 325 132V264" stroke="#CBA96A" stroke-opacity=".2"/>
+
+    <!-- Plate -->
+    <circle cx="220" cy="190" r="111" fill="#0B1713" stroke="#CBA96A" stroke-opacity=".55" stroke-width="2"/>
+    <circle cx="220" cy="190" r="98" fill="url(#plate)"/>
+    <circle cx="220" cy="190" r="81" fill="#E7DCC6" stroke="#A88D5D" stroke-opacity=".65"/>
+
+    <!-- Food illustration -->
+    <ellipse cx="220" cy="190" rx="63" ry="53" fill="url(#food)"/>
+    <ellipse cx="220" cy="190" rx="49" ry="40" fill="#C37A36"/>
+    <circle cx="196" cy="176" r="13" fill="#E8BD63"/>
+    <circle cx="239" cy="170" r="12" fill="#E7B75C"/>
+    <circle cx="218" cy="206" r="14" fill="#E9C36C"/>
+    <circle cx="253" cy="209" r="10" fill="#D8A04A"/>
+    <path d="M183 192C199 181 205 187 216 193C231 202 239 184 256 187" stroke="#52784B" stroke-width="5" stroke-linecap="round"/>
+    <path d="M205 150L214 161M238 147L229 160M270 189L258 194" stroke="#F0D38C" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Leaf details -->
+    <path d="M140 82C111 60 94 76 102 99C126 105 141 94 140 82Z" fill="#73956B"/>
+    <path d="M140 82L108 96" stroke="#D5DDB9" stroke-opacity=".6"/>
+    <path d="M298 79C324 56 344 71 337 95C313 103 298 92 298 79Z" fill="#73956B"/>
+    <path d="M298 79L331 92" stroke="#D5DDB9" stroke-opacity=".6"/>
+
+    <!-- Cutlery -->
+    <path d="M82 115V252M72 115V150M92 115V150M72 150H92" stroke="#CBA96A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M365 115V252M355 115V157C355 172 375 172 375 157V115" stroke="#CBA96A" stroke-width="3" stroke-linecap="round"/>
+    <path d="M82 252H365" stroke="#CBA96A" stroke-opacity=".25"/>
+  </g>
+
+  <!-- Footer -->
+  <text x="86" y="414" fill="#8DA99A" font-family="monospace" font-size="10" letter-spacing="2">HOSPITALITY · TECHNOLOGY · EXPERIENCE</text>
+  <text x="915" y="414" text-anchor="end" fill="#CBA96A" font-family="monospace" font-size="10">02 / 03</text>
+</svg>
