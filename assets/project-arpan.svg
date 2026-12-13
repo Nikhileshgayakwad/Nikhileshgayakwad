@@ -1,0 +1,65 @@
+
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="440" viewBox="0 0 1000 440" fill="none">
+  <defs>
+    <linearGradient id="bg" x1="0" y1="0" x2="1000" y2="440" gradientUnits="userSpaceOnUse">
+      <stop stop-color="#171612"/>
+      <stop offset="1" stop-color="#29251D"/>
+    </linearGradient>
+    <linearGradient id="gold" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#F3D99A"/>
+      <stop offset=".5" stop-color="#C5A56A"/>
+      <stop offset="1" stop-color="#8C7042"/>
+    </linearGradient>
+    <linearGradient id="fabric" x1="0" y1="0" x2="1" y2="1">
+      <stop stop-color="#4B463B"/>
+      <stop offset=".5" stop-color="#25231E"/>
+      <stop offset="1" stop-color="#6A5C43"/>
+    </linearGradient>
+    <pattern id="texture" width="8" height="8" patternUnits="userSpaceOnUse">
+      <path d="M0 8L8 0" stroke="#E7D3A0" stroke-opacity=".06"/>
+    </pattern>
+  </defs>
+
+  <rect width="1000" height="440" rx="18" fill="url(#bg)"/>
+  <rect width="1000" height="440" rx="18" fill="url(#texture)"/>
+  <rect x="1" y="1" width="998" height="438" rx="17" stroke="#C5A56A" stroke-opacity=".35"/>
+
+  <!-- Editorial frame -->
+  <path d="M42 42H958V398H42V42Z" stroke="#C5A56A" stroke-opacity=".35"/>
+  <path d="M58 58H942V382H58V58Z" stroke="#C5A56A" stroke-opacity=".12"/>
+
+  <!-- Left typography -->
+  <text x="86" y="99" fill="#C5A56A" font-family="monospace" font-size="12" letter-spacing="4">NIKHILESH.OS / PROJECT 01</text>
+
+  <text x="82" y="192" fill="url(#gold)" font-family="Georgia,serif" font-size="76" letter-spacing="8">ARPAN</text>
+  <path d="M88 213H455" stroke="url(#gold)" stroke-width="1"/>
+
+  <text x="88" y="252" fill="#F3EBDD" font-family="Georgia,serif" font-size="24" letter-spacing="3">BESPOKE TAILORING</text>
+  <text x="88" y="291" fill="#B7AA92" font-family="monospace" font-size="13">CRAFTED FOR YOUR IDENTITY.</text>
+
+  <text x="88" y="345" fill="#C5A56A" font-family="monospace" font-size="11" letter-spacing="2">DIGITAL EXPERIENCE</text>
+  <text x="88" y="367" fill="#B7AA92" font-family="monospace" font-size="11">CATALOG  /  CONTENT MANAGEMENT</text>
+
+  <!-- Tailored suit illustration -->
+  <g transform="translate(585 55)">
+    <path d="M147 28L89 48L45 107L77 136L102 111L89 288H300L287 111L312 136L344 107L300 48L242 28L194 54L147 28Z" fill="url(#fabric)" stroke="#C5A56A" stroke-opacity=".8" stroke-width="2"/>
+    <path d="M147 28L194 54L168 116L124 62L147 28Z" fill="#B5A17D" fill-opacity=".18" stroke="#C5A56A" stroke-opacity=".65"/>
+    <path d="M242 28L194 54L219 116L264 62L242 28Z" fill="#B5A17D" fill-opacity=".18" stroke="#C5A56A" stroke-opacity=".65"/>
+    <path d="M168 116L194 54L219 116L194 154L168 116Z" fill="#C5A56A" fill-opacity=".12" stroke="#C5A56A" stroke-opacity=".7"/>
+    <path d="M194 154V288" stroke="#C5A56A" stroke-opacity=".55"/>
+    <path d="M124 62L146 151L116 173" stroke="#C5A56A" stroke-opacity=".45"/>
+    <path d="M264 62L242 151L272 173" stroke="#C5A56A" stroke-opacity=".45"/>
+    <path d="M102 111L132 127L122 211L89 211" stroke="#C5A56A" stroke-opacity=".55"/>
+    <path d="M287 111L257 127L267 211L300 211" stroke="#C5A56A" stroke-opacity=".55"/>
+    <path d="M194 154L174 187L194 202L214 187L194 154Z" fill="#C5A56A" fill-opacity=".2" stroke="#C5A56A" stroke-opacity=".6"/>
+    <circle cx="205" cy="225" r="3" fill="#C5A56A"/>
+    <circle cx="205" cy="245" r="3" fill="#C5A56A"/>
+    <path d="M115 270H166L161 288H112Z" stroke="#C5A56A" stroke-opacity=".6"/>
+    <path d="M223 270H274L277 288H228Z" stroke="#C5A56A" stroke-opacity=".6"/>
+    <path d="M80 307H310" stroke="#C5A56A" stroke-opacity=".35"/>
+  </g>
+
+  <!-- Footer -->
+  <text x="86" y="414" fill="#8E8068" font-family="monospace" font-size="10" letter-spacing="2">DESIGNED WITH PRECISION · BUILT WITH PURPOSE</text>
+  <text x="915" y="414" text-anchor="end" fill="#C5A56A" font-family="monospace" font-size="10">01 / 03</text>
+</svg>
