@@ -3,12 +3,13 @@
   <img src="assets/profile-banner.svg" width="100%" alt="Nikhilesh Gayakwad — Full Stack Developer"/>
 </div>
 
+<br/>
+
 <div align="center">
   <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=18&duration=2800&pause=900&color=00D9FF&center=true&vCenter=true&width=750&lines=Initializing+NIKHILESH.OS...;Full+Stack+Developer+%7C+MERN+Stack;Building+Interfaces+%26+Backend+Systems;Learning.+Building.+Improving." alt="Developer introduction"/>
 </div>
 
 <br/>
-
 
 <div align="center">
   <img src="assets/nikhilesh-os.svg" width="100%" alt="Nikhilesh OS Developer Terminal"/>
@@ -16,16 +17,15 @@
 
 <br/>
 
-
 <div align="center">
   <a href="https://linkedin.com/in/nikhilesh-gayakwad-39523b31b/">
-    <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white"/>
+    <img src="https://img.shields.io/badge/LINKEDIN-Connect-0A66C2?style=flat-square&logo=linkedin&logoColor=white" alt="LinkedIn"/>
   </a>
   <a href="mailto:nikhileshgayakwad7@gmail.com">
-    <img src="https://img.shields.io/badge/EMAIL-Contact-00D9FF?style=flat-square&logo=gmail&logoColor=black"/>
+    <img src="https://img.shields.io/badge/EMAIL-Contact-00D9FF?style=flat-square&logo=gmail&logoColor=black" alt="Email"/>
   </a>
   <a href="https://github.com/Nikhileshgayakwad">
-    <img src="https://img.shields.io/badge/GITHUB-Profile-181717?style=flat-square&logo=github&logoColor=white"/>
+    <img src="https://img.shields.io/badge/GITHUB-Profile-181717?style=flat-square&logo=github&logoColor=white" alt="GitHub"/>
   </a>
 </div>
 
@@ -75,20 +75,28 @@ Currently pursuing B.Tech in Computer Science & Engineering, I focus on building
 </div>
 
 **LANGUAGES**
-<br/>
-<img src="https://skillicons.dev/icons?i=java,js,html,css" />
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=java,js,html,css" alt="Java, JavaScript, HTML and CSS"/>
+</div>
 
 **FRONTEND**
-<br/>
-<img src="https://skillicons.dev/icons?i=react,tailwind" />
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=react,tailwind" alt="React and Tailwind CSS"/>
+</div>
 
 **BACKEND & DATABASE**
-<br/>
-<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase" />
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase" alt="Node.js, Express, MongoDB and Supabase"/>
+</div>
 
 **DEVELOPER TOOLS**
-<br/>
-<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+
+<div align="left">
+  <img src="https://skillicons.dev/icons?i=git,github,vscode,postman" alt="Git, GitHub, VS Code and Postman"/>
+</div>
 
 ---
 
@@ -104,6 +112,10 @@ Currently pursuing B.Tech in Computer Science & Engineering, I focus on building
 <tr>
 <td width="50%" valign="top">
 
+<div align="center">
+  <img src="assets/project-arpan.svg" width="100%" alt="ARPAN Bespoke Tailoring project visual"/>
+</div>
+
 <h3>01 — ARPAN</h3>
 
 **Bespoke Tailoring Experience**
@@ -112,12 +124,18 @@ A premium digital platform for a bespoke tailoring brand, featuring a product ca
 
 `JavaScript` `Supabase` `HTML` `CSS`
 
-<a href="https://arpan-bespoke-tailoring-backend.vercel.app/">
-  <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
-</a>
+<div align="center">
+  <a href="https://arpan-bespoke-tailoring-backend.vercel.app/">
+    <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-00D9FF?style=for-the-badge&logo=vercel&logoColor=black" alt="View ARPAN live project"/>
+  </a>
+</div>
 
 </td>
 <td width="50%" valign="top">
+
+<div align="center">
+  <img src="assets/project-jevan.svg" width="100%" alt="JEVAN Restaurant project visual"/>
+</div>
 
 <h3>02 — JEVAN</h3>
 
@@ -127,14 +145,21 @@ A restaurant website with a dynamic food menu and an administration experience f
 
 `JavaScript` `Node.js` `Express.js` `MongoDB`
 
-<a href="https://resturent-gamma-one.vercel.app/">
-  <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-00D9FF?style=for-the-badge&logo=vercel&logoColor=black"/>
-</a>
+<div align="center">
+  <a href="https://resturent-gamma-one.vercel.app/">
+    <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-00D9FF?style=for-the-badge&logo=vercel&logoColor=black" alt="View JEVAN live project"/>
+  </a>
+</div>
 
 </td>
 </tr>
-<tr>
-<td colspan="2" valign="top">
+</table>
+
+<br/>
+
+<div align="center">
+  <img src="assets/project-icegry.svg" width="100%" alt="ICEGRY premium fashion project visual"/>
+</div>
 
 <h3>03 — ICEGRY</h3>
 
@@ -144,13 +169,11 @@ A modern web experience focused on responsive design, interactive UI and visual 
 
 `React` `JavaScript` `CSS`
 
-<a href="https://icegry-six.vercel.app/#/">
-  <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white"/>
-</a>
-
-</td>
-</tr>
-</table>
+<div align="center">
+  <a href="https://icegry-six.vercel.app/#/">
+    <img src="https://img.shields.io/badge/VIEW_LIVE_PROJECT-8B5CF6?style=for-the-badge&logo=vercel&logoColor=white" alt="View ICEGRY live project"/>
+  </a>
+</div>
 
 ---
 
@@ -192,11 +215,13 @@ A modern web experience focused on responsive design, interactive UI and visual 
 
 **Have an interesting idea or opportunity? Let's connect.**
 
+<br/>
+
 <a href="https://linkedin.com/in/nikhilesh-gayakwad-39523b31b/">
-  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white"/>
+  <img src="https://img.shields.io/badge/LinkedIn-Let's_Connect-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" alt="Connect on LinkedIn"/>
 </a>
 <a href="mailto:nikhileshgayakwad7@gmail.com">
-  <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white"/>
+  <img src="https://img.shields.io/badge/Email-Say_Hello-EA4335?style=for-the-badge&logo=gmail&logoColor=white" alt="Send an email"/>
 </a>
 
 <br/><br/>
