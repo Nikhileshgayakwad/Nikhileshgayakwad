@@ -23,7 +23,30 @@
 - 🎯 Aspiring Software Development Engineer.
 - ⚡ Passionate about clean UI, problem-solving and technology.
 
-- 
+
+
+---
+
+## 🛠️ Tech Stack & Tools
+
+<div align="center">
+
+### Languages
+<img src="https://skillicons.dev/icons?i=java,js,html,css" />
+
+### Frontend Development
+<img src="https://skillicons.dev/icons?i=react,tailwind" />
+
+### Backend Development & Database
+<img src="https://skillicons.dev/icons?i=nodejs,express,mongodb,supabase" />
+
+### Development Tools
+<img src="https://skillicons.dev/icons?i=git,github,vscode,postman" />
+
+</div>
+
+
+
 <div align="center">
   <img
     src="https://raw.githubusercontent.com/Nikhileshgayakwad/Nikhileshgayakwad/output/github-contribution-grid-snake-dark.svg"
